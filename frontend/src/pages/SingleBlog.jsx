@@ -54,7 +54,15 @@ export default function SingleBlog() {
       <div
         className="blog-content"
         dangerouslySetInnerHTML={{ __html: post.content }}
+        style={{ overflowX: "hidden" }}
       />
+      <style>{`
+        .blog-content img {
+          max-width: 100%;
+          height: auto;
+          display: block;
+        }
+      `}</style>
     </div>
   );
 }
