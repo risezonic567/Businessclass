@@ -6813,5 +6813,189 @@ Ultimately it’s not just the seat that makes flying business class worthwhile 
     <p class="mt-3">For international trips in particular (and overnight flights in general) business class is a massive improvement on economy. You can often get a good deal on business class flights which makes premium travel a viable proposition.</p>
 `,
   },
+  {
+    id: 33,
+    slug: "business-class-baggage-allowance-on-international-flights-what-you-can-bring",
+    metatitle: "Business Class Baggage Allowance International: Bag Limits Explained",
+    metadescription:
+      "Wondering about business class baggage allowance on international flights? See how many bags you get, weight limits, carry-on rules and tips to avoid fees.",
+    canonical:
+      "https://www.business-classflights.com/blog/business-class-baggage-allowance-on-international-flights-what-you-can-bring",
+
+    title: "Business Class Baggage Allowance on International Flights: What You Can Actually Bring",
+    category: "Business Class Flights",
+    date: "2026-12-08",
+    author: "Business-classflights Team",
+    authorAvatar:
+      "https://www.business-classflights.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png",
+
+    readingTime: "10 min read",
+    views: 1150,
+    likes: 90,
+    popularScore: 0,
+
+    image: "/blog33/Confident Traveler in a Sunlit Airport.jpg",
+    coverImage: "/blog33/Confident Traveler in a Sunlit Airport.jpg",
+
+    tags: ["Baggage Allowance", "Business Class", "Travel Tips"],
+
+    excerpt:
+      "You've booked your seat, and now you're staring at an open suitcase wondering how much of your wardrobe will fit. Before you pack, it helps to know the business class baggage allowance on international routes, because the rules are more generous than economy but not identical on every airline.",
+
+    relatedPosts: [6, 7],
+
+    schema: {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://www.business-classflights.com/blog/business-class-baggage-allowance-on-international-flights-what-you-can-bring#article",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://www.business-classflights.com/blog/business-class-baggage-allowance-on-international-flights-what-you-can-bring"
+          },
+          "headline": "Business Class Baggage Allowance on International Flights: What You Can Actually Bring",
+          "description": "Wondering about business class baggage allowance on international flights? See how many bags you get, weight limits, carry-on rules and tips to avoid fees.",
+          "image": "https://www.business-classflights.com/blog33/Confident Traveler in a Sunlit Airport.jpg",
+          "author": {
+            "@type": "Organization",
+            "name": "Business-classflights Team"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Business Class Flights",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.business-classflights.com/assets/Travel%20o%20sun%20logo%20png-0728f093.png"
+            }
+          },
+          "datePublished": "2026-12-08",
+          "dateModified": "2026-12-08"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.business-classflights.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://www.business-classflights.com/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Business Class Baggage Allowance on International Flights",
+              "item": "https://www.business-classflights.com/blog/business-class-baggage-allowance-on-international-flights-what-you-can-bring"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How many bags can I check in business class on an international flight?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually two, though some airlines allow more depending on route and status."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the weight limit the same for every airline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. 32 kg per bag is common, but some carriers use 23 kg."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I get more carry-on in business class?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often yes, typically two pieces instead of one."
+              }
+            }
+          ]
+        }
+      ]
+    },
+
+    content: `
+    <p>You've booked your seat, and now you're staring at an open suitcase wondering how much of your wardrobe will fit. Before you pack, it helps to know the business class baggage allowance on international routes, because the rules are more generous than economy but not identical on every airline.</p>
+    <p class="mt-3">This guide covers how many bags you can bring, how heavy they can be, and how to avoid surprise fees at the check-in desk.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">How Many Bags in Business Class?</h2>
+    <p>If you're asking how many bags you get in business class, the usual answer on long-haul international flights is two checked bags. Economy passengers typically get one, or sometimes none on basic fares.</p>
+    <p class="mt-3">Many major airlines, including those flying between Asia, Europe, the Middle East and North America, follow this two-bag standard. A few carriers allow three pieces on certain routes, and some use a total weight limit instead of a piece count.</p>
+    <p class="mt-3">Treat these numbers as a guide, not a guarantee. Your allowance depends on:</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li>The airline that operates or issued your ticket</li>
+      <li>Your route and destination</li>
+      <li>Your fare type (a discounted business fare can have tighter limits than a fully flexible one)</li>
+      <li>Your frequent flyer status, which can add extra pieces</li>
+    </ul>
+    <p class="mt-3">Your e-ticket and booking confirmation always show the exact allowance for your journey, so check them before you pack.</p>
+
+    <img src="/blog33/Airport Luggage Cart in Modern Terminal.jpg" alt="Airport Luggage Cart in Modern Terminal" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Business Class Checked Bags Limit: Weight and Size</h2>
+    <p>Piece count is only half the picture. The business class checked bags limit also covers how heavy and how large each bag can be.</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Weight per bag:</b> Most airlines allow up to 32 kg (70 lb) per bag in business class. Some set it at 23 kg (50 lb), particularly on certain European or Asian carriers and routes, so don't assume.</li>
+      <li><b>Size:</b> The common maximum is around 158 cm (62 inches) in total dimensions, meaning length plus width plus height.</li>
+      <li><b>Overweight bags:</b> Go even a little over and you may pay a fee, or be asked to repack at the counter.</li>
+    </ul>
+    <p class="mt-3">Two bags at 32 kg each is a lot of luggage, up to 64 kg in total. If you're travelling on a route with a 23 kg limit, you'll need to be much more selective.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Business Class Luggage Allowance for Carry-On</h2>
+    <p>Your checked bags aren't the whole story. The business class luggage allowance also includes cabin baggage, and this is where you get a real edge over economy.</p>
+    <p class="mt-3">Most airlines let business class passengers bring two carry-on items: usually one cabin bag plus a personal item such as a laptop bag, handbag or briefcase. Carry-on weight limits commonly sit between 7 and 10 kg per piece, though some airlines allow more.</p>
+    <p class="mt-3">Carry-on size limits are strictly checked, so measure your bag against the airline's published dimensions. If you board in business class, you'll also tend to get priority access to overhead bin space, which makes life easier on a full flight.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Perks That Come With Business Class Baggage</h2>
+    <p>The allowance isn't the only upgrade. Business class passengers usually get extras that make the whole process smoother:</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Priority baggage handling:</b> Your bags are tagged "Priority" and tend to come off the belt first. After a long-haul flight, that saves real time.</li>
+      <li><b>Dedicated check-in:</b> Separate counters usually mean shorter queues and a calmer start to the trip.</li>
+      <li><b>Extra allowance for status holders:</b> Elite frequent flyers may add one more bag on top of their business class limit.</li>
+    </ul>
+
+    <img src="/blog33/Relaxed Traveler in Airport Lounge.jpg" alt="Relaxed Traveler in Airport Lounge" class="img-fluid w-full h-auto mt-4 mb-4 rounded-xl" />
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">What Changes From Airline to Airline?</h2>
+    <p>This is the part that trips people up. Even on international routes, baggage rules vary by carrier.</p>
+    <p class="mt-3">Some airlines are generous with weight but strict on size. Others limit you by piece count but let you check heavier bags. If your trip includes multiple airlines, the rules that apply generally depend on how the ticket was issued, and the strictest segment can affect your allowance. Codeshare flights are another place where confusion happens.</p>
+    <p class="mt-3">There are also routes where the allowance differs from the airline's standard. Flights to or from certain countries, or on specific aircraft, can carry their own limits. The safest habit is to read the baggage section of your ticket instead of relying on what a friend got on a different trip.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Practical Packing Tips</h2>
+    <p>A bigger allowance doesn't mean you should pack everything you own. A few habits help:</p>
+    <ul class="list-disc ml-6 space-y-2 mt-3">
+      <li><b>Weigh your bags at home.</b> A cheap luggage scale saves you from repacking in the airport queue.</li>
+      <li><b>Pack heavy items in the checked bags</b> and keep valuables, medication, chargers and documents in your carry-on.</li>
+      <li><b>Leave room for the return trip.</b> If you're shopping abroad, you'll want space (and weight) to spare.</li>
+      <li><b>Check restricted items.</b> Power banks, liquids and some electronics have separate rules, whatever your cabin.</li>
+      <li><b>Keep a photo of your bag and tag.</b> If something goes missing, it speeds up the claim.</li>
+    </ul>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">What If You Go Over the Limit?</h2>
+    <p>Excess baggage fees on international flights can be steep, sometimes charged per kilo or per extra piece. If you're only slightly over, moving a few items to your carry-on may solve it. If you genuinely need more space, many airlines let you buy extra baggage in advance online, which is usually cheaper than paying at the airport.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Final Thoughts</h2>
+    <p>For most international trips, the business class baggage allowance means two checked bags of up to 32 kg each, plus two carry-on items, along with priority handling that makes arrival easier. Because the details differ by airline, route and fare, always confirm the allowance on your ticket before you pack.</p>
+    <p class="mt-3">If you'd like help comparing fares or finding business class options with baggage terms that fit your trip, the team at Business Class Flight is happy to help you plan with confidence.</p>
+
+    <h2 class="text-2xl font-bold mt-10 mb-4">Quick FAQ</h2>
+    <p class="mt-3"><b>How many bags can I check in business class on an international flight?</b><br/>Usually two, though some airlines allow more depending on route and status.</p>
+    <p class="mt-3"><b>Is the weight limit the same for every airline?</b><br/>No. 32 kg per bag is common, but some carriers use 23 kg.</p>
+    <p class="mt-3"><b>Do I get more carry-on in business class?</b><br/>Often yes, typically two pieces instead of one.</p>
+`,
+  },
 
 ];
